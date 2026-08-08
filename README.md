@@ -1,54 +1,49 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=280&section=header&text=Johan%20Balderas&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Software%20%7C%20Co-Founder%20@%20AkbalCode&descAlignY=60&descSize=22&descColor=ffffff" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a365d,100:2c5282&height=200&section=header&text=Johan%20Balderas&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Ingeniero%20en%20Desarrollo%20y%20Gesti%C3%B3n%20de%20Software&descAlignY=65&descSize=20&descColor=e2e8f0" width="100%"/>
 </div>
+
+<br/>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0072FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+;Especialista+en+React,+Next.js+y+Docker+;Co-Fundador+de+AkbalCode+;Buscando+Estadías+Profesionales+(2026)+" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2C5282&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js+%7C+Python;Automatizaci%C3%B3n+%26+Sistemas+de+Gesti%C3%B3n;Abierto+a+oportunidades+en+TI" alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
-<br/>
 
 ---
 
-###  Sobre mí
+### Sobre mí
 
-<table>
-  <tr>
-    <td valign="center">
-      <br/>
-      ¡Hola! Soy <b>Johan Emmanuel Balderas Alfonso</b>.
-      <br/><br/>
-      Como estudiante de Ingeniería y <b>Co-fundador de AkbalCode</b>, combino la teoría académica con la práctica del emprendimiento real. No solo escribo código; construyo soluciones.
-      <br/><br/>
-      <b>Actualmente:</b> Desarrollando aplicaciones escalables con Next.js.<br/>
-      <b>Aprendiendo:</b> Arquitectura de Microservicios y Cloud Computing.<br/>
-      <b>Meta 2026:</b> Realizar estadías profesionales donde pueda impactar con mi código.
-      <br/>
-    </td>
-  </tr>
-</table>
+¡Hola! Soy **Johan Emmanuel Balderas Alfonso**, Ingeniero en Desarrollo y Gestión de Software egresado de la Universidad Tecnológica de Tehuacán (promedio **9.4**).
+
+Tengo experiencia práctica en desarrollo **Full Stack**, automatización de procesos comerciales y soporte técnico de infraestructura. Me gusta construir soluciones que realmente mejoren la operación de un negocio: sistemas internos, APIs seguras y flujos automatizados.
+
+Actualmente estoy en búsqueda de oportunidades en **departamentos de TI** de empresas sólidas, preferentemente en la zona de **Puebla** o en modalidad **presencial / híbrida**. También abierto a reubicación si el proyecto y las condiciones lo valen.
+
+- **Enfoque actual:** Desarrollo de aplicaciones escalables y automatización de procesos  
+- **Aprendiendo:** Arquitectura de microservicios y Cloud Computing  
+- **Objetivo:** Aportar valor real en un equipo de tecnología estable
 
 <br/>
 
-###  Tech Stack & Herramientas
+### Tech Stack
 
 <div align="center">
-  
-  **Frontend**<br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,bootstrap" />
-  
-  <br/><br/>
-  
-  **Backend & Base de Datos**<br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,php" />
-  
-  <br/><br/>
-  
-  **DevOps & Herramientas**<br/>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,linux" />
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,bootstrap" />
+
+<br/><br/>
+
+**Backend & Base de Datos**  
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,php,python" />
+
+<br/><br/>
+
+**DevOps & Herramientas**  
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,linux" />
 
 </div>
 
@@ -56,32 +51,39 @@
 
 ---
 
-###  Mis Proyectos Desplegados
+### Proyectos
 
-| Proyecto | Descripción | Demo en Vivo |
+| Proyecto | Descripción | Estado / Demo |
 | :--- | :--- | :--- |
-| **Reserva Now** | Landing page para sistema de reservaciones. | [Ver Proyecto](https://www.reserva-now.com) |
+| **Reserva-Now** | Plataforma SaaS para gestión automatizada de citas. Panel administrativo + notificaciones en tiempo real. | [Ver demo](https://www.reserva-now.com) |
+| **CrossCodex** | Sistema Full Stack con pasarelas de pago digitales e integración de APIs para transacciones seguras. | Proyecto personal |
+| **Dentaris & Medix** | APIs para gestión de expedientes clínicos y citas médicas con autenticación JWT y cifrado de datos. | Proyecto personal |
+| **Trading Automation** | Automatización concurrente en Python + flujos N8N para consumo y análisis de datos en tiempo real. | Proyecto personal |
 
 <br/>
 
 ---
 
-###  Actividad y Racha
+### Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=EmmanuelBalde3434&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=EmmanuelBalde3434&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="160"/>
 </div>
 
 <br/>
 
 <div align="center">
-  
   <a href="https://www.linkedin.com/in/johan-emmanuel-balderas-alfonso" target="_blank">
-    <img src="https://img.shields.io/badge/Conectemos_en_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010" height="40" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35"/>
   </a>
-  
-  <br/><br/>
-  
+  &nbsp;&nbsp;
+  <a href="mailto:johan0balderas@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
   <sub><i>"La innovación distingue a los líderes de los seguidores."</i></sub>
-  
 </div>
