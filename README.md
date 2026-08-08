@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2C5282&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js+%7C+Python;Automatizaci%C3%B3n+%26+Sistemas+de+Gesti%C3%B3n;Abierto+a+oportunidades+en+TI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2C5282&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js+%7C+Python;Automatizaci%C3%B3n+de+procesos+%26+Sistemas+de+gesti%C3%B3n;Abierto+a+oportunidades+en+TI" alt="Typing SVG" />
   </a>
 </div>
 
@@ -18,13 +18,23 @@
 
 ¡Hola! Soy **Johan Emmanuel Balderas Alfonso**, Ingeniero en Desarrollo y Gestión de Software egresado de la Universidad Tecnológica de Tehuacán (promedio **9.4**).
 
-Tengo experiencia práctica en desarrollo **Full Stack**, automatización de procesos comerciales y soporte técnico de infraestructura. Me gusta construir soluciones que realmente mejoren la operación de un negocio: sistemas internos, APIs seguras y flujos automatizados.
+Durante la carrera me enfoqué en construir soluciones reales más que solo cumplir con tareas académicas. He trabajado tanto en el **frontend** como en el **backend**, y me gusta especialmente la parte de automatizar procesos y crear sistemas internos que realmente ayuden a las personas a trabajar mejor.
 
-Actualmente estoy en búsqueda de oportunidades en **departamentos de TI** de empresas sólidas, preferentemente en la zona de **Puebla** o en modalidad **presencial / híbrida**. También abierto a reubicación si el proyecto y las condiciones lo valen.
+**Qué sé hacer:**
+- Desarrollar aplicaciones web completas con **Next.js, React, Node.js y Python**
+- Diseñar e implementar **APIs RESTful** seguras (JWT, cifrado)
+- Automatizar flujos de trabajo con **N8N** y herramientas similares
+- Trabajar con bases de datos relacionales (**MySQL**)
+- Usar **Docker**, Git y flujos básicos de CI/CD
+- Dar soporte técnico y resolver problemas de infraestructura
 
-- **Enfoque actual:** Desarrollo de aplicaciones escalables y automatización de procesos  
-- **Aprendiendo:** Arquitectura de microservicios y Cloud Computing  
-- **Objetivo:** Aportar valor real en un equipo de tecnología estable
+**Cómo lo aprendí:**
+- Formación universitaria + proyectos reales durante la carrera
+- Estadía profesional como Frontend Developer en **1Degree**
+- Prácticas como Software Developer en **Azul Clarito** (automatización comercial)
+- Proyectos personales donde he construido sistemas de gestión, APIs y plataformas SaaS
+
+Actualmente busco integrarme a un **departamento de TI** de una empresa sólida, preferentemente en la zona de **Puebla** (presencial o híbrido). También estoy abierto a reubicación si la oportunidad lo vale.
 
 <br/>
 
@@ -55,9 +65,9 @@ Actualmente estoy en búsqueda de oportunidades en **departamentos de TI** de em
 
 | Proyecto | Descripción | Estado / Demo |
 | :--- | :--- | :--- |
-| **Reserva-Now** | Plataforma SaaS para gestión automatizada de citas. Panel administrativo + notificaciones en tiempo real. | [Ver demo](https://www.reserva-now.com) |
-| **CrossCodex** | Sistema Full Stack con pasarelas de pago digitales e integración de APIs para transacciones seguras. | Proyecto personal |
-| **Dentaris & Medix** | APIs para gestión de expedientes clínicos y citas médicas con autenticación JWT y cifrado de datos. | Proyecto personal |
+| **Reserva-Now** | Plataforma SaaS para gestión automatizada de citas. Incluye panel administrativo y notificaciones en tiempo real. | [Ver demo](https://www.reserva-now.com) |
+| **CrossCodex** | Sistema Full Stack con integración de APIs y pasarelas de pago digitales. | Proyecto personal |
+| **Dentaris & Medix** | APIs para gestión de expedientes clínicos y citas médicas con autenticación JWT y cifrado. | Proyecto personal |
 | **Trading Automation** | Automatización concurrente en Python + flujos N8N para consumo y análisis de datos en tiempo real. | Proyecto personal |
 
 <br/>
